@@ -1,0 +1,14 @@
+# requirements_GPU.txt
+# 適用於：whisper_typer_GPU.py（NVIDIA GPU 版本）
+#
+# 安裝指令：pip install -r requirements_GPU.txt
+#
+# 注意：faster-whisper 需要 CUDA 12.x 環境
+#       如果遇到 DLL 問題（RTX 40/50 系列），程式已內建自動修復
+
+PyQt6>=6.5.0
+faster-whisper>=1.0.0
+sounddevice>=0.4.6
+keyboard>=0.13.5
+numpy>=1.24.0
+torch>=2.1.0

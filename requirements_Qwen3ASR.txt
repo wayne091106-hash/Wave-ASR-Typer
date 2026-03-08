@@ -1,0 +1,19 @@
+# requirements_Qwen3ASR.txt
+# 適用於：whisper_typer_Qwen3ASR.py（Qwen3-ASR GPU 版本）
+#
+# 安裝指令：pip install -r requirements_Qwen3ASR.txt
+#
+# 注意：
+#   - 需要 NVIDIA GPU 及 CUDA 12.x
+#   - Qwen3-ASR-0.6B 約需 2GB VRAM
+#   - Qwen3-ASR-2B 約需 6GB VRAM（準確率更高）
+#   - qwen_asr 套件請參考官方安裝方式：
+#     https://huggingface.co/Qwen/Qwen3-ASR-0.6B
+
+PyQt6>=6.5.0
+sounddevice>=0.4.6
+keyboard>=0.13.5
+numpy>=1.24.0
+torch>=2.1.0
+transformers>=4.40.0
+qwen_asr

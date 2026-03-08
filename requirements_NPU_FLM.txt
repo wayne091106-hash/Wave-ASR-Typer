@@ -1,0 +1,20 @@
+# requirements_NPU_FLM.txt
+# 適用於：whisper_typer_NPU_FLM.py（AMD NPU via FastFlowLM 版本）
+#
+# 安裝指令：pip install -r requirements_NPU_FLM.txt
+#
+# ⚠️ 額外必要步驟（pip 無法自動完成）：
+#   1. 安裝 FastFlowLM：https://github.com/FastFlowLM/FastFlowLM
+#      下載 flm-setup.exe 並執行（需 AMD Ryzen AI XDNA2 NPU）
+#   2. 下載 Whisper 模型：
+#      在 PowerShell 執行 `flm pull whisper-v3`
+#   3. 確認 NPU 驅動版本 >= 32.0.203.304
+#      （工作管理員 → 效能 → NPU 可查看）
+
+PyQt6>=6.5.0
+sounddevice>=0.4.6
+keyboard>=0.13.5
+numpy>=1.24.0
+openai>=1.0.0
+requests>=2.28.0
+scipy>=1.10.0
